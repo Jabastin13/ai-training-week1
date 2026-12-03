@@ -1,3 +1,3 @@
-# AI Training Week 1 - Feature Branch
+# AI Training Week 1 - Main Branch
 
-This is the feature branch version.
+This is the main branch version.
